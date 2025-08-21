@@ -1,0 +1,16 @@
+===================================================
+STACK is : customQA
+URL is   : https://creo.staging-portal.ptc.com/creoplus
+===================================================
+Name of the Organization is : PTC Creo+ Portal Automation
+User is : creoplusqa+qa-auto2-admin01@outlook.com
+Test run started at : Wed Aug 20 2025 23:55:27 GMT+0000 (Coordinated Universal Time)
+===================================================
+Total tests         Not found
+Passed tests        Not found
+Failed tests        Not found
+Skipped tests       Not found
+==========================================================
+Failed Test Cases:
+==========================================================
+None
